@@ -12,4 +12,6 @@ public sealed interface SafechatGroup extends SafechatEntry permits SafechatGrou
 		return new SafechatGroupImpl(text, Collections.unmodifiableList(entries));
 	}
 	record SafechatGroupImpl(String text, List<SafechatEntry> entries) implements SafechatGroup {}
+
+	SafechatGroup EMPTY = of("empty", List.of());
 }

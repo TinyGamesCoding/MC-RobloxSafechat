@@ -12,10 +12,12 @@ import java.io.OutputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
-import java.util.ArrayList;
+import java.util.Collection;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.stream.Stream;
 
 import static me.thosea.robloxsafechat.vcommon.SafechatConstants.LOGGER;
@@ -26,23 +28,20 @@ public final class MessageHandler {
 
 	private static final DocumentBuilderFactory FACTORY = DocumentBuilderFactory.newInstance();
 
-	private static final List<SafechatGroup> presets = new ArrayList<>();
+	private static final Map<String, SafechatGroup> presets = new HashMap<>();
 	private static boolean isReadError = false;
 
 	public static boolean isIsReadError() {
 		return isReadError;
 	}
 
-	public static List<SafechatGroup> getPresets() {
-		return Collections.unmodifiableList(presets);
+	public static Collection<SafechatGroup> getAllPresets() {
+		return Collections.unmodifiableCollection(presets.values());
 	}
 
 	public static SafechatGroup getSelectedPreset() {
 		String selected = SafechatConfig.INSTANCE.selectedPreset.get();
-		for(SafechatGroup preset : presets) {
-			if(preset.text().equals(selected)) return preset;
-		}
-		return SafechatGroup.of("root", List.of());
+		return presets.getOrDefault(selected, SafechatGroup.EMPTY);
 	}
 
 	public static void reload() {
@@ -86,9 +85,11 @@ public final class MessageHandler {
 
 		String tagName = document.getTagName();
 		if("mcsafechat".equals(tagName)) {
-			presets.add(SafechatXmlParser.parse(name, document));
+			SafechatGroup group = SafechatXmlParser.parse(name, document);
+			presets.put(group.text(), group);
 		} else if("roblox".equals(tagName)) {
-			presets.add(Roblox2007XmlParser.parse(name, document));
+			SafechatGroup group = Roblox2007XmlParser.parse(name, document);
+			presets.put(group.text(), group);
 		} else {
 			throw new IllegalStateException("Unknown tag name " + tagName);
 		}
