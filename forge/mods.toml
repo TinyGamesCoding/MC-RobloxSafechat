@@ -10,8 +10,9 @@ modId = "robloxsafechat"
 version = "${version}"
 displayName = "RobloxSafechat"
 authors = "Tiny Games & Thosea"
-logoFile = "robloxsafechat-icon.png"
 description = "Roblox's old safechat feature from 2007-2014 now in Minecraft!"
+logoFile = "robloxsafechat-icon.png"
+logoBlur = true
 [[dependencies.robloxsafechat]]
 modId = "minecraft"
 versionRange = "${forge_minecraft_range}"
