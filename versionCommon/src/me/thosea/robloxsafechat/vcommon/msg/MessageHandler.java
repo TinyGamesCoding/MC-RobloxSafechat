@@ -52,8 +52,8 @@ public final class MessageHandler {
 		LOGGER.info("Loading messages");
 		presets.clear();
 		try {
-			doLoad();
 			isReadError = false;
+			doLoad();
 		} catch(IOException e) {
 			LOGGER.error("Failed to read messages from {}", PRESETS_FOLDER.toAbsolutePath());
 			isReadError = true;
