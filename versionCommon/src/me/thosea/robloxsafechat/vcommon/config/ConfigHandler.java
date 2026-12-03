@@ -29,11 +29,11 @@ public final class ConfigHandler {
 
 	public static void reload() {
 		try {
-			doLoad();
 			isReadError = false;
+			doLoad();
 		} catch(Exception e) {
-			LOGGER.error("Failed to read config file from {}", CONFIG_FILE, e);
 			isReadError = true;
+			LOGGER.error("Failed to read config file from {}", CONFIG_FILE, e);
 		}
 	}
 
