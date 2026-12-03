@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "robloxsafechat",
+  "version": "${version}",
+  "name": "RobloxSafechat",
+  "description": "Roblox's old safechat feature from 2007-2014 now in Minecraft!",
+  "license": "ISC",
+  "icon": "assets/robloxsafechat/icon.png",
+  "environment": "client",
+  "authors": [
+    "Tiny Games - idea, icons & all default messages",
+    "Thosea - programming"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/robloxsafechat/",
+    "sources": "https://github.com/imthosea/MC-RobloxSafechat/",
+    "issues": "https://github.com/imthosea/MC-RobloxSafechat/issues/"
+  },
+  "entrypoints": {
+    "client": [
+      "me.thosea.robloxsafechat.fabric.platform.FabricRobloxSafechat"
+    ]
+  },
+  "depends": {
+    "minecraft": "${fabric_minecraft_range}",
+    "fabric-api": "*"
+  },
+  "accessWidener": "robloxsafechat.accesswidener",
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.source": "https://github.com/imthosea/MC-RobloxSafechat",
+        "modmenu.issues": "https://github.com/imthosea/MC-RobloxSafechat/issues",
+        "modmenu.wiki": "https://github.com/imthosea/MC-RobloxSafechat/wiki",
+        "modmenu.modrinth": "https://modrinth.com/mod/robloxsafechat/"
+      },
+      "update_checker": true
+    }
+  },
+  "mixins": [
+    "${fabric_mixin_file}"
+  ]
+}

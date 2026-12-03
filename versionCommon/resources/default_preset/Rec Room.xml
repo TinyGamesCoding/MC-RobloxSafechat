@@ -1,0 +1,30 @@
+<mcsafechat>
+    <Group name="Greetings">
+        <Chat text="Hi!"/>
+        <Chat text="Bye!"/>
+        <Chat text="Ready?"/>
+        <Chat text="BRB"/>
+        <Chat text="Let's go!"/>
+    </Group>
+    <Group name="Locations">
+        <Chat text="Come with me"/>
+        <Chat text="Help!"/>
+        <Chat text="Let's party up!"/>
+        <Chat text="Let's be friends!"/>
+        <Chat text="May I pick the room?"/>
+    </Group>
+    <Group name="Cheers">
+        <Chat text="Yes"/>
+        <Chat text="OK"/>
+        <Chat text="Thanks"/>
+        <Chat text="LOL"/>
+        <Chat text="You look great!"/>
+    </Group>
+    <Group name="Jeers">
+        <Chat text="No"/>
+        <Chat text="Boo"/>
+        <Chat text="Sorry"/>
+        <Chat text="I don't like this"/>
+        <Chat text="What the coach?!"/>
+    </Group>
+</mcsafechat>

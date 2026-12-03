@@ -1,0 +1,106 @@
+<mcsafechat>
+    <Group name="Greetings">
+        <Chat text="Hi there!"/>
+        <Chat text="Nice to meet you."/>
+        <Chat text="Welcome"/>
+        <Chat text="I'm glad you're here!"/>
+        <Chat text="Well played."/>
+        <Chat text="Good morning."/>
+        <Chat text="Hello."/>
+        <Chat text="Good evening."/>
+        <Chat text="Nice to meet you!"/>
+        <Chat text="Long time no see!"/>
+        <Chat text="We meet again..."/>
+        <Chat text="Thanks, as always!"/>
+        <Chat text="Same here!"/>
+        <Chat text="Go easy on me"/>
+    </Group>
+    <Group name="Preparation">
+        <Chat text="OK"/>
+        <Chat text="All right!"/>
+        <Chat text="Please wait."/>
+        <Chat text="Ready!"/>
+        <Chat text="Thank you for waiting."/>
+        <Chat text="I'll be away for a bit."/>
+        <Chat text="I'm back."/>
+        <Chat text="I'll spectate."/>
+        <Chat text="I'm taking a break."/>
+        <Chat text="Please enter the ring."/>
+        <Chat text="Please wait until the ring is full."/>
+        <Chat text="Waiting for other participants."/>
+        <Chat text="Please change teams."/>
+        <Chat text="One more battle with the same teams!"/>
+        <Chat text="Changing fighter."/>
+        <Chat text="Changing stage."/>
+        <Chat text="Changing rules."/>
+    </Group>
+    <Group name="Before Battle (1)">
+        <Chat text="Go easy on me!"/>
+        <Chat text="Let's have some fun."/>
+        <Chat text="I'm excited!"/>
+        <Chat text="I'm so thrilled!"/>
+        <Chat text="Bring it on!"/>
+        <Chat text="Let's get started!"/>
+        <Chat text="You can't stop me!"/>
+        <Chat text="I play for keeps..."/>
+        <Chat text="I'm gonna get flashy!"/>
+        <Chat text="I'm gonna win!"/>
+        <Chat text="I'm burning to fight!"/>
+        <Chat text="Let's really go for it!"/>
+        <Chat text="I'll end it here!"/>
+    </Group>
+    <Group name="Before Battle (2)">
+        <Chat text="I'll win this time!"/>
+        <Chat text="I can keep going!"/>
+        <Chat text="I've got you now!"/>
+        <Chat text="Our battle starts here!"/>
+        <Chat text="Let's have a good battle!"/>
+        <Chat text="I'm gonna go all out from the beginning!"/>
+        <Chat text="Edges don't scare me!"/>
+        <Chat text="Lose the battle, win the war, launch the opponent!"/>
+        <Chat text="Hear the roar of my full-force netural attack!"/>
+        <Chat text="Going for a flashy attack!"/>
+        <Chat text="I'll take you on!"/>
+    </Group>
+    <Group name="Thoughts (1)">
+        <Chat text="Good!"/>
+        <Chat text="Good fight!"/>
+        <Chat text="Perfect!"/>
+        <Chat text="Nice!"/>
+        <Chat text="Nice fight!"/>
+        <Chat text="Wonderful!"/>
+        <Chat text="Nicely done!"/>
+        <Chat text="I expected nothing less!"/>
+        <Chat text="Woah!"/>
+        <Chat text="Lucky!"/>
+        <Chat text="It's decided!"/>
+        <Chat text="What a comeback!"/>
+        <Chat text="Dunktastic!"/>
+    </Group>
+    <Group name="Thoughts (2)">
+        <Chat text="Nice teamwork!"/>
+        <Chat text="What a great team!"/>
+        <Chat text="That was a close one!"/>
+        <Chat text="So close!"/>
+        <Chat text="Grrrrr."/>
+        <Chat text="You got me!"/>
+        <Chat text="How dissapointing!"/>
+        <Chat text="I'll try harder next time!"/>
+        <Chat text="Congrats!"/>
+        <Chat text="Thanks"/>
+    </Group>
+    <Group name="Goodbyes">
+        <Chat text="I'll leave after a few more rounds."/>
+        <Chat text="The next battle is my last."/>
+        <Chat text="I'm gonna head out."/>
+        <Chat text="Shutting down the arena!"/>
+        <Chat text="Fun times!"/>
+        <Chat text="Peace!"/>
+        <Chat text="Let's smash again!"/>
+        <Chat text="Thanks!"/>
+        <Chat text="Bye bye!"/>
+        <Chat text="Goodbye."/>
+        <Chat text="Good night!"/>
+        <Chat text="Thank you very much."/>
+    </Group>
+</mcsafechat>

@@ -1,0 +1,38 @@
+<mcsafechat>
+    <Group name="General">
+        <Chat text="⚡ Confirm"/>
+        <Chat text="⚡ Good game"/>
+        <Chat text="⚡ Good luck"/>
+        <Chat text="⚡ So close"/>
+        <Chat text="⚡ Play again"/>
+        <Chat text="⚡ Done"/>
+        <Chat text="⚡ Oof"/>
+        <Chat text="⚡ Okay"/>
+        <Chat text="⚡ Nice one"/>
+        <Chat text="⚡ Well played"/>
+    </Group>
+    <Group name="Coordination">
+        <Chat text="⚡ Help"/>
+        <Chat text="⚡ Follow me"/>
+        <Chat text="⚡ On my way"/>
+        <Chat text="⚡ Ready"/>
+        <Chat text="⚡ Try again"/>
+        <Chat text="⚡ Group up"/>
+        <Chat text="⚡ Let's go"/>
+        <Chat text="⚡ Over here"/>
+        <Chat text="⚡ I got this"/>
+        <Chat text="⚡ Spread Out"/>
+    </Group>
+    <Group name="Play">
+        <Chat text="⚡ Incoming"/>
+        <Chat text="⚡ Watch out"/>
+        <Chat text="⚡ Hold this area"/>
+        <Chat text="⚡ Trade"/>
+        <Chat text="⚡ Use ability"/>
+        <Chat text="⚡ Almost done"/>
+        <Chat text="⚡ Attack"/>
+        <Chat text="⚡ Fallback"/>
+        <Chat text="⚡ Move"/>
+        <Chat text="⚡ My bad"/>
+    </Group>
+</mcsafechat>

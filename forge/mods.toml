@@ -1,0 +1,21 @@
+# (renamed by gradle)
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "ISC"
+issueTrackerURL = "https://github.com/imthosea/MC-RobloxSafechat/issues"
+logoFile = "robloxsafechat-icon.png"
+bannerFile = "robloxsafechat-icon.png"
+
+[[mods]]
+modId = "robloxsafechat"
+version = "${version}"
+displayName = "RobloxSafechat"
+authors = "Tiny Games & Thosea"
+description = "Roblox's old safechat feature from 2007-2014 now in Minecraft!"
+[[dependencies.robloxsafechat]]
+modId = "minecraft"
+versionRange = "${forge_minecraft_range}"
+${maybe_legacy_mandatory_line}
+
+[[mixins]]
+config = "${forge_mixin_file}"
