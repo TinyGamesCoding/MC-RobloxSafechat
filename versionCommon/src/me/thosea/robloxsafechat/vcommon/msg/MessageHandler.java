@@ -55,8 +55,8 @@ public final class MessageHandler {
 			isReadError = false;
 			doLoad();
 		} catch(IOException e) {
-			LOGGER.error("Failed to read messages from {}", PRESETS_FOLDER.toAbsolutePath());
 			isReadError = true;
+			LOGGER.error("Failed to read messages from {}", PRESETS_FOLDER.toAbsolutePath());
 		}
 	}
 
@@ -75,6 +75,12 @@ public final class MessageHandler {
 					isReadError = true;
 				}
 			});
+		}
+		if(!isReadError && presets.isEmpty()) {
+			isReadError = true;
+			LOGGER.error("No safechat presets found. " +
+					"Remember you can delete the presets folder to regenerate it " +
+					"with the default presets if needed.");
 		}
 	}
 
