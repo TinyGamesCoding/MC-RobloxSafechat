@@ -41,7 +41,11 @@ public final class MessageHandler {
 
 	public static SafechatGroup getSelectedPreset() {
 		String selected = SafechatConfig.INSTANCE.selectedPreset.get();
-		return presets.getOrDefault(selected, SafechatGroup.EMPTY);
+		SafechatGroup group = presets.get(selected);
+		if(group != null) {
+			return group;
+		}
+		return presets.isEmpty() ? SafechatGroup.EMPTY : presets.values().iterator().next();
 	}
 
 	public static void reload() {
