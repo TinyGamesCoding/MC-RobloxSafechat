@@ -1,4 +1,4 @@
-<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<roblox xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
   <External>null</External>
   <External>nil</External>
   <utterance>Use the Chat menu to talk to me.</utterance>
@@ -733,53 +733,5 @@
     <utterance>I give it a 8 out of 10</utterance>
     <utterance>I give it a 9 out of 10</utterance>
     <utterance>I give it a 10 out of 10!</utterance>
-  </utterance>
-  <utterance>
-    ez
-    <utterance>
-      Questions
-      <utterance>Hey helper, how play game?</utterance>
-      <utterance>Anyone else really like Rick Astley?</utterance>
-      <utterance>You're a great person! Do you want to play some Hypixel games with me?</utterance>
-      <utterance>If the Minecraft world is infinite, how does the sun revolve around it?</utterance>
-      <utterance>Maybe we can have a rematch?</utterance>
-      <utterance>What happens if I add chocolate milk to macaroni and cheese?</utterance>
-      <utterance>I like pasta, do you prefer nachos?</utterance>
-      <utterance>Lets be friends instead of fighting okay?</utterance>
-      <utterance>I like pasta, do you prefer nachos?</utterance>
-    </utterance>
-    <utterance>
-      Statements
-      <utterance>Sometimes I sing soppy, love songs in the car.</utterance>
-      <utterance>I like long walks on the beach and playing Hypixel</utterance>
-      <utterance>In my free time I like to watch cat videos on Youtube</utterance>
-      <utterance>When I saw the witch with the potion, I knew there was trouble brewing.</utterance>
-      <utterance>Hello everyone! I am an innocent player who loves everything Hypixel.</utterance>
-      <utterance>Doin a bamboozle fren.</utterance>
-      <utterance>I had something to say, then I forgot it.</utterance>
-      <utterance>When nothing is right, go left.</utterance>
-      <utterance>You are very good at the game friend.</utterance>
-      <utterance>I like pineapple on my pizza</utterance>
-      <utterance>Can you paint with all the colors of the wind</utterance>
-      <utterance>Blue is greener than purple for sure</utterance>
-      <utterance>I need help, teach me how to play!</utterance>
-      <utterance>Your personality shines brighter than the sun.</utterance>
-      <utterance>I heard you like Minecraft, so I built a computer in Minecraft in which you can Minecraft while Minecrafting in your Minecraft.</utterance>
-      <utterance>Why can't the Ender Dragon read a book? Because he always starts at the End.</utterance>
-      <utterance>I sometimes try to say bad things then this happens :(</utterance>
-    </utterance>
-    <utterance>
-      Exclaimation
-      <utterance>Wait... This isn't what I typed!</utterance>
-      <utterance>Please go easy on me, this is my first game!</utterance>
-      <utterance>Plz give me doggo memes!</utterance>
-      <utterance>Behold, the great and powerful, my magnificent and almighty nemesis!</utterance>
-      <utterance>Your clicks per second are godly :eek:</utterance>
-      <utterance>I need help, teach me how to play!</utterance>
-      <utterance>I like Minecraft pvp but you are truly better than me!</utterance>
-      <utterance>I have really enjoyed playing with you! &lt;3</utterance>
-      <utterance>ILY &lt;3</utterance>
-      <utterance>Pineapple doesn't go on pizza!</utterance>
-    </utterance>
   </utterance>
 </roblox>
