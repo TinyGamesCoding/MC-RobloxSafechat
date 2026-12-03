@@ -12,7 +12,7 @@ displayName = "RobloxSafechat"
 authors = "Tiny Games & Thosea"
 description = "Roblox's old safechat feature from 2007-2014 now in Minecraft!"
 logoFile = "robloxsafechat-icon.png"
-logoBlur = true
+logoBlur = false
 [[dependencies.robloxsafechat]]
 modId = "minecraft"
 versionRange = "${forge_minecraft_range}"
