@@ -3,7 +3,7 @@
   "id": "robloxsafechat",
   "version": "${version}",
   "name": "RobloxSafechat",
-  "description": "Roblox's old safechat feature from 2007-2014 now in Minecraft!",
+  "description": "Roblox's old safechat feature from 2007-2014, now in Minecraft!",
   "license": "ISC",
   "icon": "robloxsafechat-icon.png",
   "environment": "client",
