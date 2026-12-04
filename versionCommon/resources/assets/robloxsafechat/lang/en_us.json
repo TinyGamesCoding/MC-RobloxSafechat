@@ -30,7 +30,7 @@
 
   "config_tg_website": "Open online website/converter",
   "config_open_folder": "Open config folder",
-  "config_open_msg_folder": "Open messages folder",
+  "config_open_msg_folder": "Open presets folder",
   "config_reload": "Reload presets & config",
 
   "config_chat_error_1": "RobloxSafechat failed to read your config/messages, ",
