@@ -123,7 +123,7 @@ tasks.processResources {
 			rename { "robloxsafechat-forge.mixins.json" }
 			if(legacy) filter { line ->
 				if("\"refmap\"" in line) {
-					"\"refmap\": \"robloxsafechat-forge.mixins.refmap.json\","
+					"\"refmap\": \"robloxsafechat-forge.mixins.refmap.json\""
 				} else {
 					line
 				}
