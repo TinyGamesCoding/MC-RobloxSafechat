@@ -28,18 +28,6 @@
   "config_show_arrows_next_to_groups_off": "Show arrows next to groups: OFF",
   "config_show_arrows_next_to_groups_tooltip_off": "Each group's names appear as they are read from the config.",
 
-  "config_opacity_settings": "Opacity Settings",
-  "config_mouse_affects_opacity_on": "Mouse Affects Opacity: ON",
-  "config_mouse_affects_opacity_tooltip_on": "Mouse movements and its distance from the button will affect its opacity.",
-  "config_mouse_affects_opacity_off": "Mouse Affects Opacity: OFF",
-  "config_mouse_affects_opacity_tooltip_off": "The mouse has no effect on the button's opacity.",
-  "config_chat_field_fill_affects_opacity_on": "Chat Fill Affects Opacity: ON",
-  "config_chat_field_fill_affects_opacity_tooltip_on": "As the chat bar gets closer to filling, the opacity of the button will decrease.",
-  "config_chat_field_fill_affects_opacity_off": "Chat Fill Affects Opacity: OFF",
-  "config_chat_field_fill_affects_opacity_tooltip_off": "How close the chat bar is to filling will not affect opacity.",
-  "config_opacity_multiplier": "Opacity Multiplier: %.1f",
-  "config_opacity_multiplier_tooltip": "Multiplied against the resulting opacity for the final opacity of the chat icon.\nDisabling other opacity-changing options will make this the only factor.",
-
   "config_tg_website": "Open online website/converter",
   "config_open_folder": "Open config folder",
   "config_open_msg_folder": "Open messages folder",

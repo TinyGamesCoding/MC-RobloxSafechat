@@ -6,6 +6,7 @@ public final class SafechatConfig {
 	private SafechatConfig() {}
 
 	public static final SafechatConfig INSTANCE = new SafechatConfig();
+	public static final int CONFIG_VERSION = 3;
 
 	public final ConfigOption<String> selectedPreset = new ConfigOption<>(
 			"selected_preset",
@@ -90,38 +91,6 @@ public final class SafechatConfig {
 			}
 	);
 
-	public final ConfigOption<Float> opacityMultiplier = new ConfigOption<>(
-			"opacity_multiplier",
-			ConfigOption.floatOptionType(0f, 1.5f),
-			1.0f,
-			(value, setter) -> {
-				setter.setText("config_opacity_multiplier", value);
-				setter.setTooltip("config_opacity_multiplier_tooltip");
-			}
-	);
-	public final ConfigOption<Boolean> chatFieldFillAffectsOpacity = new ConfigOption<>(
-			"chat_field_fill_affects_opacity",
-			ConfigOption.BOOLEAN_TYPE,
-			true,
-			(value, setter) -> {
-				setter.setTextTooltip(
-						value ? "config_chat_field_fill_affects_opacity_on" : "config_chat_field_fill_affects_opacity_off",
-						value ? "config_chat_field_fill_affects_opacity_tooltip_on" : "config_chat_field_fill_affects_opacity_tooltip_off"
-				);
-			}
-	);
-	public final ConfigOption<Boolean> mouseAffectsOpacity = new ConfigOption<>(
-			"mouse_affects_opacity",
-			ConfigOption.BOOLEAN_TYPE,
-			true,
-			(value, setter) -> {
-				setter.setTextTooltip(
-						value ? "config_mouse_affects_opacity_on" : "config_mouse_affects_opacity_off",
-						value ? "config_mouse_affects_opacity_tooltip_on" : "config_mouse_affects_opacity_tooltip_off"
-				);
-			}
-	);
-
 	public final List<ConfigOption<?>> allOptions = List.of(
 			selectedPreset,
 			scale,
@@ -130,9 +99,6 @@ public final class SafechatConfig {
 			textScaleThreshold,
 			groupsAreAlsoTexts,
 			showArrowsNextToGroups,
-			flipGroups,
-			opacityMultiplier,
-			chatFieldFillAffectsOpacity,
-			mouseAffectsOpacity
+			flipGroups
 	);
 }

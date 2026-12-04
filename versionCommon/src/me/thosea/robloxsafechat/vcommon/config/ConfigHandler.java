@@ -15,11 +15,10 @@ import java.nio.file.StandardOpenOption;
 
 import static me.thosea.robloxsafechat.vcommon.SafechatConstants.CONFIG_FILE;
 import static me.thosea.robloxsafechat.vcommon.SafechatConstants.LOGGER;
+import static me.thosea.robloxsafechat.vcommon.config.SafechatConfig.CONFIG_VERSION;
 
 public final class ConfigHandler {
 	private ConfigHandler() {}
-
-	private static final int CONFIG_VERSION = 2;
 
 	private static boolean isReadError;
 

@@ -13,7 +13,7 @@ import java.nio.file.StandardCopyOption;
  * From config version 1 (v1.1.0) to config version 2 (v2.2.0),
  * where messages are now stored in the "Presets" folder instead of one file
  */
-public class Update1To2 implements UpdateHandler {
+public final class Update1To2 implements UpdateHandler {
 	@Override
 	public void transform(JsonObject root) throws IOException {
 		root.addProperty("selected_preset", "Default");

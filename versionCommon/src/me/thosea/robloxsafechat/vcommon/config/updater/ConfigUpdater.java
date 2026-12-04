@@ -12,7 +12,8 @@ public final class ConfigUpdater {
 
 	public static final UpdateHandler[] UPDATERS = {
 			new Update0To1(),
-			new Update1To2()
+			new Update1To2(),
+			new Update2To3()
 	};
 
 	@FunctionalInterface

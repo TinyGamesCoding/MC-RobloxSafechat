@@ -9,7 +9,7 @@ import me.thosea.robloxsafechat.vcommon.config.updater.ConfigUpdater.UpdateHandl
  * From config version 0 (v1.0.0, used when the JSON specifies no config option
  * because 1.0.0 didn't have one) to config version 1 (v1.1.0)
  */
-public class Update0To1 implements UpdateHandler {
+public final class Update0To1 implements UpdateHandler {
 	@Override
 	public void transform(JsonObject root) {
 		JsonElement textScaleThreshold = root.get("min_text_scale_for_scrolling");
