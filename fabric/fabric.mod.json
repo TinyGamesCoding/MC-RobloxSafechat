@@ -8,8 +8,8 @@
   "icon": "robloxsafechat-icon.png",
   "environment": "client",
   "authors": [
-    "Tiny Games - idea, icons & all default messages",
-    "Thosea - programming"
+    "Tiny Games",
+    "Thosea"
   ],
   "contact": {
     "homepage": "https://tinygames.teamcelestial.org/projects/mc-safechat/home",
@@ -29,10 +29,10 @@
   "custom": {
     "modmenu": {
       "links": {
-        "modmenu.source": "https://github.com/imthosea/MC-RobloxSafechat",
         "modmenu.issues": "https://github.com/imthosea/MC-RobloxSafechat/issues",
         "modmenu.wiki": "https://github.com/imthosea/MC-RobloxSafechat/wiki",
-        "modmenu.modrinth": "https://modrinth.com/mod/robloxsafechat/"
+        "modmenu.modrinth": "https://modrinth.com/mod/robloxsafechat/",
+        "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/robloxsafechat"
       },
       "update_checker": true
     }
