@@ -14,10 +14,10 @@ import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
 import java.util.Collection;
 import java.util.Collections;
-import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.TreeMap;
 import java.util.stream.Stream;
 
 import static me.thosea.robloxsafechat.vcommon.SafechatConstants.LOGGER;
@@ -28,7 +28,7 @@ public final class MessageHandler {
 
 	private static final DocumentBuilderFactory FACTORY = DocumentBuilderFactory.newInstance();
 
-	private static final Map<String, SafechatGroup> presets = new HashMap<>();
+	private static final Map<String, SafechatGroup> presets = new TreeMap<>(Collections.reverseOrder());
 	private static boolean isReadError = false;
 
 	public static boolean isIsReadError() {
