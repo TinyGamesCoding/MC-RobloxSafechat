@@ -48,6 +48,9 @@ if(branch.versions.minecraft.get() != "1.20.1") {
 dependencies {
 	compileOnly(libs.mixin)
 	implementation(project(":versionCommon"))
+	if(!obfuscated) {
+		compileOnly(libs.mixinextras)
+	}
 }
 
 sourceSets.main {
