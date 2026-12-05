@@ -45,7 +45,7 @@ public interface PlatformMethods {
 		String clazz;
 		if(serviceName.contains("Fabric")) {
 			clazz = fabricMethods;
-		} else if(serviceName.contains("ModLauncher")) {
+		} else if(serviceName.contains("ModLauncher") || serviceName.contains("FML")) {
 			clazz = forgeMethods;
 		} else {
 			throw new IllegalStateException("Unknown mixin service: " + serviceName);
