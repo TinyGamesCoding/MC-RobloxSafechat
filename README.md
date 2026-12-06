@@ -17,5 +17,5 @@ Or maybe you want to change the messages you can chat with?! Then you would go t
 ### Also check out the [wiki](https://github.com/imthosea/MC-RobloxSafechat/wiki)!
 
 
-Programming and docs written by [Thosea](https://github.com/ItsThosea/).  
-Idea, icons and default messages done by [Tiny Games](https://github.com/TinyGamesCoding/), who has also made other ports of safechat, like a [Chrome extension!](https://github.com/TinyGamesCoding/Roblox-Safechat-Extension)
+Programming and docs written by [Thosea](https://github.com/imthosea/).  
+Idea, icons and default messages done by [Tiny Games](https://github.com/TinyGamesCoding/), who has also made other ports of safechat, like a [Chrome extension](https://github.com/TinyGamesCoding/Roblox-Safechat-Extension).
