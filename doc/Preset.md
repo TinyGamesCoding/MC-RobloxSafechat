@@ -24,7 +24,7 @@ and a group is defined like this:
 </Group>
 ```
 
-What if we put some more together?
+What if we put some together?
 ```xml
 <mcsafechat>
   <Chat text="This is in the root group"/>
