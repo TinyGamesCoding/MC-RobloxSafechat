@@ -1,5 +1,6 @@
 import net.neoforged.moddevgradle.dsl.NeoForgeExtension
 import net.neoforged.moddevgradle.legacyforge.dsl.LegacyForgeExtension
+import org.gradle.internal.execution.caching.CachingState.enabled
 import java.util.*
 
 plugins {
@@ -18,6 +19,7 @@ plugins {
 }
 
 val obfuscated = branch.versions.isObfuscated.get().toBooleanStrict()
+val useMixinExtras = branch.versions.useMixinExtras.get().toBooleanStrict()
 tasks.compileJava {
 	/*
 	 * obfuscated releases use different mappings on fabric/forge,
@@ -48,7 +50,7 @@ if(branch.versions.minecraft.get() != "1.20.1") {
 dependencies {
 	compileOnly(libs.mixin)
 	implementation(project(":versionCommon"))
-	if(!obfuscated) {
+	if(useMixinExtras) {
 		compileOnly(libs.mixinextras)
 	}
 }
