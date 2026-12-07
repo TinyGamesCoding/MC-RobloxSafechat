@@ -27,7 +27,7 @@ and a group is defined like this:
 </Group>
 ```
 
-What if we put some together? (You can also download the XML <a href="../doc_assets/docs/GroupsDemo.xml?raw=true" target="_blank">here.</a>)
+What if we put some together?
 ```xml
 <mcsafechat>
   <Chat text="This is in the root group."/>
@@ -42,6 +42,7 @@ What if we put some together? (You can also download the XML <a href="../doc_ass
   </Group>
 </mcsafechat>
 ```
+You can also download the XML <a href="../doc_assets/docs/GroupsDemo.xml?raw=true" target="_blank">here.
 <p>
   <img height="500" src="../doc_assets/docs/3.png" />
 </p>
