@@ -42,7 +42,7 @@ What if we put some together?
   </Group>
 </mcsafechat>
 ```
-You can also download the XML <a href="../doc_assets/docs/GroupsDemo.xml?raw=true" target="_blank">here.
+You can also download the XML [here.](../doc_assets/docs/GroupsDemo.xml?raw=true)
 <p>
   <img height="500" src="../doc_assets/docs/3.png" />
 </p>
